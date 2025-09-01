@@ -1,0 +1,113 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="IboMasterPage.Master.cs" Inherits="IboActivity.IboMasterPage" %>
+
+<!DOCTYPE html>
+<html>
+<head runat="server">
+    <title>My Profile Website</title>
+    
+    
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+    
+    <style>
+        body {
+            font-family: 'Press Start 2P', monospace;
+            margin: 0;
+            padding: 0;
+            background: #d7f0fc; 
+            color: #1a1a1a;
+        }
+
+        .container {
+            width: 1000px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+            padding-bottom: 30px; 
+        }
+
+        header {
+            background: #a3d5f7;
+            padding: 15px;
+            text-align: center;
+            border-bottom: 4px solid #81c0e8;
+            box-shadow: 4px 4px 0 #81c0e8;
+        }
+
+        nav {
+            background: #c7e8fc;
+            padding: 10px 0;
+            border-bottom: 4px solid #a3d5f7;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px;
+        }
+
+        nav a {
+            display: block;
+            padding: 8px 12px;
+            background: #a3d5f7;
+            color: #1a1a1a;
+            text-decoration: none;
+            border: 2px solid #81c0e8;
+            border-radius: 4px;
+            font-size: small;
+            transition: 0.2s;
+            text-align: center;
+            width: 149px;
+        }
+
+        nav a:hover,
+        nav a.active {
+            background: #4da6ff;
+            color: white;
+            border-color: #337ab7;
+        }
+
+        main {
+            padding: 20px;
+            flex: 1;
+            background: #e3f5ff; 
+            border: 8px solid #a3d5f7;  
+            box-shadow: 4px 4px 0 #81c0e8;
+            border-radius: 4px;
+            max-width: 900px;
+            margin: 20px auto; 
+            text-align: center; 
+        }
+
+        img {
+            image-rendering: pixelated;
+        }
+    </style>
+</head>
+<body>
+    <form runat="server">
+        <div class="container">
+            <header>
+                <h1 style="font-family: 'Press Start 2P', monospace; font-size: large;">
+                    ✧˚ ⋆｡˚ MY SPACE ⋆⭒˚.⋆
+                </h1>
+            </header>
+
+            <nav>
+                <a id="homeLink" runat="server" href="231843IboHome.aspx">Home</a>
+                <a id="aboutLink" runat="server" href="231843IboAbout.aspx">About Me</a>
+                <a id="educationLink" runat="server" href="231843IboEducation.aspx">Education</a>
+                <a id="skillsLink" runat="server" href="231843IboSkills.aspx">Skills</a>
+                <a id="hobbiesLink" runat="server" href="231843IboHobbies.aspx">Hobbies</a>
+                <a id="achievementsLink" runat="server" href="231843IboAchievements.aspx">Achievements</a>
+                <a id="galleryLink" runat="server" href="231843IboGallery.aspx">Gallery</a>
+                <a id="projectsLink" runat="server" href="231843IboProjects.aspx">Projects</a>
+                <a id="contactLink" runat="server" href="231843IboContact.aspx">Contact</a>
+                <a id="goalsLink" runat="server" href="231843IboGoals.aspx">Goals</a>
+            </nav>
+
+            <main>
+                <asp:ContentPlaceHolder ID="MainContent" runat="server" />
+            </main>
+        </div>
+    </form>
+</body>
+</html>

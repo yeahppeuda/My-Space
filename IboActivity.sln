@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35303.130
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "IboActivity", "IboActivity\IboActivity.csproj", "{56269E42-EC37-40F3-84AB-595FEA0F9D68}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{56269E42-EC37-40F3-84AB-595FEA0F9D68}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{56269E42-EC37-40F3-84AB-595FEA0F9D68}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{56269E42-EC37-40F3-84AB-595FEA0F9D68}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{56269E42-EC37-40F3-84AB-595FEA0F9D68}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {CFD50629-12A5-47DC-A328-870780C68973}
+	EndGlobalSection
+EndGlobal
